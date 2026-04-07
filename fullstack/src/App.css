@@ -1,0 +1,180 @@
+body{
+ font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+ background:linear-gradient(135deg,#e3f2fd,#ffffff);
+ margin:0;
+}
+
+/* card layout */
+.container{
+  width:600px;   /* increased from 420px */
+  margin:auto;
+  margin-top:60px;
+  padding:25px;
+  background:white;
+  border-radius:12px;
+  box-shadow:0 6px 18px rgba(0,0,0,0.15);
+  text-align:center;
+}
+
+/* headings */
+h2{
+ color:#1a237e;
+ margin-bottom:5px;
+}
+
+h3{
+ color:#3949ab;
+}
+
+/* inputs */
+input,select{
+ width:100%;
+ padding:10px;
+ margin:8px 0;
+ border-radius:6px;
+ border:1px solid #ccc;
+ outline:none;
+ font-size:14px;
+}
+
+input:focus,select:focus{
+ border-color:#3949ab;
+ box-shadow:0 0 4px rgba(57,73,171,0.3);
+}
+
+/* buttons */
+button{
+ background:#3949ab;
+ color:white;
+ padding:8px 14px;
+ margin-top:8px;
+ border:none;
+ border-radius:6px;
+ cursor:pointer;
+ transition:0.3s;
+ font-size:13px;
+}
+
+button:hover{
+ background:#1a237e;
+}
+
+.logout{
+ background:#e53935;
+}
+
+.logout:hover{
+ background:#b71c1c;
+}
+
+/* table */
+table{
+ width:100%;
+ margin-top:15px;
+ border-collapse:collapse;
+ table-layout:auto;
+}
+
+th,td{
+ padding:8px;
+ text-align:center;
+ border-bottom:1px solid #ddd;
+ white-space:nowrap;
+}
+
+th{
+ background:#3949ab;
+ color:white;
+}
+
+/* edit button */
+.editBtn{
+ background:#3f51b5;
+ padding:4px 10px;
+ font-size:12px;
+}
+
+/* delete button */
+.deleteBtn{
+ background:crimson;
+ padding:4px 10px;
+ font-size:12px;
+}
+
+/* average box */
+.average{
+ margin-top:15px;
+ padding:10px;
+ background:#e8eaf6;
+ border-radius:8px;
+ font-weight:bold;
+}
+
+/* captcha */
+.captchaBox{
+ background:#f5f7ff;
+ padding:10px;
+ margin:10px auto;
+ border-radius:8px;
+ width:80%;
+}
+
+.error{
+ color:red;
+ font-size:14px;
+ margin-top:5px;
+}
+
+.link{
+ color:blue;
+ cursor:pointer;
+ margin-left:5px;
+}
+
+.link:hover{
+ text-decoration:underline;
+}
+table{
+ width:100%;
+ border-collapse:collapse;
+ table-layout:fixed;   /* important */
+}
+
+th,td{
+ padding:8px 6px;
+ text-align:center;
+ border-bottom:1px solid #ddd;
+ font-size:13px;
+ word-wrap:break-word;
+}
+
+/* column widths */
+th:nth-child(1), td:nth-child(1){
+ width:22%;
+}
+
+th:nth-child(2), td:nth-child(2){
+ width:23%;
+}
+
+th:nth-child(3), td:nth-child(3){
+ width:12%;
+}
+
+th:nth-child(4), td:nth-child(4){
+ width:10%;
+}
+
+th:nth-child(5), td:nth-child(5){
+ width:10%;
+}
+
+th:nth-child(6), td:nth-child(6){
+ width:10%;
+}
+
+/* button size */
+.editBtn,.deleteBtn{
+ font-size:11px;
+ padding:4px 6px;
+}
